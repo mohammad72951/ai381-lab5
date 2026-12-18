@@ -1,0 +1,3 @@
+NAME                         READY   STATUS    RESTARTS   AGE    IP            NODE       NOMINATED NODE   READINESS GATES
+churn-api-56c45f68ff-np6vp   1/1     Running   0          105s   10.244.0.23   minikube   <none>           <none>
+churn-api-56c45f68ff-zhcpl   1/1     Running   0          98s    10.244.0.24   minikube   <none>           <none>
